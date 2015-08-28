@@ -1,1 +1,1 @@
-Welcome to the Sphere!
+Welcome to the INITIAL PAGE!
