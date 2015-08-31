@@ -1,1 +1,1 @@
-Check if this wiki is synchronized to Tsuchihasi2 correctly.
+This is the final experiment of wiki sync.
