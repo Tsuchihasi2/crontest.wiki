@@ -1,1 +1,1 @@
-Finished!
+Check if this wiki is synchronized to Tsuchihasi2 correctly.
