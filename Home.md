@@ -1,1 +1,1 @@
-Wikisyncは、うまくいくかな？
+Wikisyncは、うまくいってる？
