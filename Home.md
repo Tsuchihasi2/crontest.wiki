@@ -1,1 +1,1 @@
-This is the final experiment of wiki sync.
+Wikisyncは、うまくいくかな？
